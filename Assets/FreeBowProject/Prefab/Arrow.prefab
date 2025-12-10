@@ -112,7 +112,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73f141e23435bf342bfedfb74f74e21c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroyObject
-  lifeTime: 2
+  lifeTime: 20
 --- !u!1 &1769337598482281027
 GameObject:
   m_ObjectHideFlags: 0
